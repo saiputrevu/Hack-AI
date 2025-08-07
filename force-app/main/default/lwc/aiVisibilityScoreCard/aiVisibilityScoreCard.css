@@ -1,0 +1,575 @@
+.ai-visibility-banner {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+}
+
+/* Banner Header */
+.banner-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.headline-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.0625rem;
+}
+
+.titles-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.title-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.main-title {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 300;
+    font-size: 48px;
+    line-height: 60px;
+    color: #2e2e2e;
+    opacity: 0.8;
+    margin: 0;
+}
+
+.filter-bar {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    background: white;
+    padding: 1rem;
+    border-radius: 20px;
+    min-width: 506px;
+}
+
+.filter-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.filter-label {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: #2e2e2e;
+}
+
+.filter-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.3125rem 0.75rem;
+    background: white;
+    border: 1px solid #c9c9c9;
+    border-radius: 4px;
+    min-width: 150px;
+}
+
+.filter-value {
+    font-family: 'SF Pro Display', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #2e2e2e;
+}
+
+.subtitle-section {
+    margin-top: 0;
+}
+
+.subtitle-text {
+    font-family: 'Avant Garde For Salesforce', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0.26px;
+    color: #181818;
+    margin: 0;
+}
+
+.negative-text {
+    color: #e3066a;
+}
+
+/* Description Section */
+.description-section {
+    display: flex;
+    align-items: center;
+    gap: 1.0625rem;
+    padding: 0;
+}
+
+.description-content {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    width: 100%;
+    position: relative;
+}
+
+.description-text {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: normal;
+    color: #181818;
+    opacity: 0.5;
+    margin: 0;
+    max-width: 821px;
+    padding-left: 1.4375rem;
+    padding-top: 0.0625rem;
+}
+
+.description-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 0;
+    height: 37px;
+}
+
+.rotate-90 {
+    transform: rotate(90deg);
+}
+
+/* Quick Wins Section */
+.quick-wins-section {
+    background: #fafcff;
+    padding: 1rem 0.0625rem 1.5rem;
+    border-radius: 0;
+    margin: 0;
+}
+
+.quick-wins-title {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    color: #181818;
+    opacity: 0.8;
+    margin: 0 0 1.5rem 0;
+    padding: 0 0.0625rem;
+}
+
+.quick-wins-grid {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.quick-win-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid #c9c9c9;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 140px;
+    min-width: 296px;
+    max-width: 456px;
+    flex: 1;
+    position: relative;
+}
+
+.quick-win-card::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border: 1px solid #c9c9c9;
+    border-radius: 13px;
+    pointer-events: none;
+    box-shadow: 0px 2px 2px 0px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex: 1;
+    padding-right: 2.5rem;
+}
+
+.win-title {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 22px;
+    color: #2e2e2e;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.win-description {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+    color: #5c5c5c;
+    margin: 0;
+    flex: 1;
+}
+
+.card-actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+}
+
+/* Action Button Styling - Figma Exact Match */
+.action-button-container {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 0;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.action-button {
+    background: #ffffff;
+    border: 1px solid #5c5c5c;
+    border-radius: 9999px;
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+    padding: 0.0625rem 1rem;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+    content-stretch: stretch;
+    flex-shrink: 0;
+}
+
+.action-button:hover {
+    background: #f8f9fa;
+    border-color: #5c5c5c;
+}
+
+.action-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(2, 80, 217, 0.2);
+}
+
+.button-icon {
+    position: relative;
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-text {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: -0.078px;
+    color: #0250d9;
+    text-align: center;
+    white-space: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    leading: 0;
+    not-italic: true;
+    text-nowrap: true;
+    tracking: -0.078px;
+}
+
+.score-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0;
+}
+
+.header-left {
+    flex: 1;
+}
+
+.score-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 0 0.25rem 0;
+    color: #2c2c2c;
+}
+
+.score-subtitle {
+    font-size: 0.875rem;
+    margin: 0;
+    color: #5c5c5c;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+.trend-badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.trend-badge.positive {
+    background-color: #056764;
+    color: white;
+}
+
+.trend-badge.negative {
+    background-color: #b60554;
+    color: white;
+}
+
+.score-content {
+    padding: 1rem;
+}
+
+.main-score {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 0.75rem;
+}
+
+.score-circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #4992fe 0%, #056764 100%);
+    border-radius: 50%;
+    color: white;
+    box-shadow: 0 4px 12px rgba(73, 146, 254, 0.3);
+}
+
+.score-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.score-label {
+    font-size: 0.75rem;
+    opacity: 0.9;
+    margin-top: 0.25rem;
+}
+
+.score-description {
+    flex: 1;
+}
+
+.score-description p {
+    margin: 0 0 0.5rem 0;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #2c2c2c;
+}
+
+.score-description strong {
+    color: #4992fe;
+    font-weight: 600;
+}
+
+.score-detail {
+    font-size: 0.875rem;
+    color: #5c5c5c;
+    margin: 0;
+}
+
+.score-breakdown {
+    margin-bottom: 1.5rem;
+}
+
+.breakdown-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin: 0 0 1rem 0;
+    color: #2c2c2c;
+}
+
+.breakdown-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.breakdown-item {
+    background: white;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #e5e5e5;
+}
+
+.breakdown-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.breakdown-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #2c2c2c;
+}
+
+.breakdown-value {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #4992fe;
+}
+
+.breakdown-progress {
+    margin-top: 0.5rem;
+}
+
+.quick-actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+    .ai-visibility-banner {
+        padding: 1rem;
+    }
+    
+    .title-row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .filter-bar {
+        min-width: auto;
+        width: 100%;
+    }
+    
+    .main-title {
+        font-size: 36px;
+        line-height: 44px;
+    }
+}
+
+@media (max-width: 768px) {
+    .ai-visibility-banner {
+        padding: 1rem;
+    }
+    
+    .main-title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    
+    .subtitle-text {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    
+    .filter-bar {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .quick-wins-grid {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .quick-win-card {
+        min-width: 100%;
+        max-width: 100%;
+    }
+
+    .main-score {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .score-circle {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .score-value {
+        font-size: 2rem;
+    }
+    
+    .quick-actions {
+        flex-direction: column;
+    }
+    
+    .quick-actions lightning-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .ai-visibility-banner {
+        padding: 0.75rem;
+    }
+    
+    .main-title {
+        font-size: 24px;
+        line-height: 32px;
+    }
+    
+    .filter-bar {
+        padding: 0.75rem;
+    }
+
+    .score-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .header-right {
+        align-self: flex-start;
+    }
+    
+    .score-content {
+        padding: 0.75rem;
+    }
+    
+    .main-score {
+        padding: 1rem;
+    }
+} 

@@ -1,0 +1,100 @@
+<template>
+    <lightning-card>
+        <div slot="header" class="score-header">
+            <div class="header-left">
+                <h2 class="score-title">AI Visibility Score</h2>
+                <p class="score-subtitle">Overall performance across all metrics</p>
+            </div>
+            <div class="header-right">
+                <lightning-badge 
+                    label={trendValue} 
+                    class={trendClass}>
+                </lightning-badge>
+            </div>
+        </div>
+        
+        <div class="score-content">
+            <!-- Main Score Display -->
+            <div class="main-score">
+                <div class="score-circle">
+                    <div class="score-value">{score}</div>
+                    <div class="score-label">out of 100</div>
+                </div>
+                <div class="score-description">
+                    <p>Your AI visibility is performing <strong>{performanceLevel}</strong></p>
+                    <p class="score-detail">{scoreDescription}</p>
+                </div>
+            </div>
+            
+            <!-- Score Breakdown -->
+            <div class="score-breakdown">
+                <h3 class="breakdown-title">Score Breakdown</h3>
+                <div class="breakdown-grid">
+                    <div class="breakdown-item">
+                        <div class="breakdown-header">
+                            <span class="breakdown-label">Content Quality</span>
+                            <span class="breakdown-value">{contentQuality}</span>
+                        </div>
+                        <lightning-progress-bar 
+                            value={contentQualityValue} 
+                            variant="base"
+                            class="breakdown-progress">
+                        </lightning-progress-bar>
+                    </div>
+                    
+                    <div class="breakdown-item">
+                        <div class="breakdown-header">
+                            <span class="breakdown-label">Technical SEO</span>
+                            <span class="breakdown-value">{technicalSeo}</span>
+                        </div>
+                        <lightning-progress-bar 
+                            value={technicalSeoValue} 
+                            variant="base"
+                            class="breakdown-progress">
+                        </lightning-progress-bar>
+                    </div>
+                    
+                    <div class="breakdown-item">
+                        <div class="breakdown-header">
+                            <span class="breakdown-label">User Experience</span>
+                            <span class="breakdown-value">{userExperience}</span>
+                        </div>
+                        <lightning-progress-bar 
+                            value={userExperienceValue} 
+                            variant="base"
+                            class="breakdown-progress">
+                        </lightning-progress-bar>
+                    </div>
+                    
+                    <div class="breakdown-item">
+                        <div class="breakdown-header">
+                            <span class="breakdown-label">Brand Authority</span>
+                            <span class="breakdown-value">{brandAuthority}</span>
+                        </div>
+                        <lightning-progress-bar 
+                            value={brandAuthorityValue} 
+                            variant="base"
+                            class="breakdown-progress">
+                        </lightning-progress-bar>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <lightning-button 
+                    label="View Detailed Report" 
+                    icon-name="utility:right"
+                    variant="neutral"
+                    onclick={handleViewReport}>
+                </lightning-button>
+                <lightning-button 
+                    label="Optimize Score" 
+                    icon-name="utility:up"
+                    variant="brand"
+                    onclick={handleOptimize}>
+                </lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template> 

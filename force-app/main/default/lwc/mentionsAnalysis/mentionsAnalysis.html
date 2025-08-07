@@ -1,0 +1,61 @@
+<template>
+    <div class="object-card">
+        <div class="card-header">
+            <div class="card-icon calculated-insight-icon">
+                <lightning-icon icon-name="custom:custom63" size="small"></lightning-icon>
+            </div>
+            <div class="header-content">
+                <h3 class="card-title">Site Mentions Analysis</h3>
+                <p class="card-subtitle">Track how AI systems reference your business</p>
+            </div>
+            <lightning-button 
+                label="Manage Questions" 
+                variant="neutral" 
+                size="small"
+                class="manage-button">
+            </lightning-button>
+        </div>
+        
+        <div class="card-content">
+            <div class="mention-item">
+                <div class="mention-info">
+                    <div class="mention-question">Where can I find freshly roasted single-origin coffee?</div>
+                    <div class="mention-stats">Mentioned in 8/10 AI responses</div>
+                </div>
+                <lightning-badge label="Mentioned" class="badge-success"></lightning-badge>
+            </div>
+            
+            <div class="mention-item">
+                <div class="mention-info">
+                    <div class="mention-question">Which coffee roasters have sustainable sourcing practices?</div>
+                    <div class="mention-stats">Mentioned in 7/10 AI responses</div>
+                </div>
+                <lightning-badge label="Mentioned" class="badge-success"></lightning-badge>
+            </div>
+            
+            <div class="mention-item">
+                <div class="mention-info">
+                    <div class="mention-question">Are there any local coffee shops with good espresso blends?</div>
+                    <div class="mention-stats">Mentioned in 2/10 AI responses</div>
+                </div>
+                <lightning-badge label="Low" class="badge-warning"></lightning-badge>
+            </div>
+            
+            <div class="mention-item">
+                <div class="mention-info">
+                    <div class="mention-question">Where can I find organic cold brew coffee online?</div>
+                    <div class="mention-stats">Mentioned in 0/10 AI responses</div>
+                </div>
+                <lightning-badge label="No mention" class="badge-error"></lightning-badge>
+            </div>
+            
+            <div class="mention-item">
+                <div class="mention-info">
+                    <div class="mention-question">Can you suggest a place to find specialty coffee equipment?</div>
+                    <div class="mention-stats">Mentioned in 0/10 AI responses</div>
+                </div>
+                <lightning-badge label="No mention" class="badge-error"></lightning-badge>
+            </div>
+        </div>
+    </div>
+</template> 

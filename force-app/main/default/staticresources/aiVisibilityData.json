@@ -1,0 +1,216 @@
+{
+  "dashboard": {
+    "title": "AI Visibility Dashboard",
+    "subtitle": "Comprehensive visibility and performance insights",
+    "lastUpdated": "2024-01-15T10:30:00Z"
+  },
+  "aiVisibilityScore": {
+    "mainScore": "92",
+    "contentQuality": "95%",
+    "technicalSeo": "88%",
+    "userExperience": "90%",
+    "brandAuthority": "85%",
+    "trendValue": "+7%",
+    "trendType": "positive",
+    "monthlyTrend": [
+      {"month": "Jan", "value": 75},
+      {"month": "Feb", "value": 82},
+      {"month": "Mar", "value": 78},
+      {"month": "Apr", "value": 85},
+      {"month": "May", "value": 88},
+      {"month": "Jun", "value": 92}
+    ]
+  },
+  "metrics": {
+    "totalMentions": {
+      "value": "2,847",
+      "change": "+12%",
+      "changeType": "positive",
+      "period": "In January"
+    },
+    "responseRate": {
+      "value": "67%",
+      "change": "-3%",
+      "changeType": "negative",
+      "period": "In January"
+    },
+    "sentimentScore": {
+      "value": "4.2/5",
+      "badgeText": "Positive trend",
+      "badgeType": "success",
+      "period": "In January"
+    },
+    "pagePerformance": {
+      "value": "89%",
+      "change": "+8%",
+      "changeType": "positive",
+      "period": "In January"
+    }
+  },
+  "performanceMetrics": {
+    "searchImpressions": "1,247",
+    "clickThroughRate": "89%",
+    "averageLoadTime": "2.3s",
+    "bounceRate": "32%"
+  },
+  "insights": [
+    {
+      "type": "positive",
+      "title": "Strong Content Performance",
+      "description": "Your content is ranking well for target keywords with 85% visibility score",
+      "icon": "utility:check"
+    },
+    {
+      "type": "warning",
+      "title": "Mobile Optimization Needed",
+      "description": "Mobile page speed is 15% below optimal, affecting mobile search rankings",
+      "icon": "utility:warning"
+    },
+    {
+      "type": "positive",
+      "title": "Backlink Quality Improving",
+      "description": "Domain authority increased by 8 points this month",
+      "icon": "utility:up"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "high",
+      "title": "Optimize Mobile Page Speed",
+      "description": "Implement image compression and lazy loading to improve mobile performance",
+      "impact": "+15% Impact",
+      "estimatedTime": "2-3 hours"
+    },
+    {
+      "priority": "medium",
+      "title": "Add Schema Markup",
+      "description": "Implement structured data for better search result appearance",
+      "impact": "+8% Impact",
+      "estimatedTime": "4-6 hours"
+    },
+    {
+      "priority": "low",
+      "title": "Update Meta Descriptions",
+      "description": "Optimize meta descriptions for 25 underperforming pages",
+      "impact": "+3% Impact",
+      "estimatedTime": "1-2 hours"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Competitor A",
+      "score": 78,
+      "change": "+2%",
+      "trend": "up"
+    },
+    {
+      "name": "Competitor B",
+      "score": 85,
+      "change": "-1%",
+      "trend": "down"
+    },
+    {
+      "name": "Competitor C",
+      "score": 92,
+      "change": "+5%",
+      "trend": "up"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Search",
+      "percentage": 45,
+      "trend": "up"
+    },
+    {
+      "name": "Direct Traffic",
+      "percentage": 25,
+      "trend": "stable"
+    },
+    {
+      "name": "Social Media",
+      "percentage": 20,
+      "trend": "up"
+    },
+    {
+      "name": "Referral",
+      "percentage": 10,
+      "trend": "down"
+    }
+  ],
+  "topPages": [
+    {
+      "title": "Homepage",
+      "views": 15420,
+      "score": 95,
+      "trend": "up"
+    },
+    {
+      "title": "Product Overview",
+      "views": 12350,
+      "score": 88,
+      "trend": "up"
+    },
+    {
+      "title": "About Us",
+      "views": 9870,
+      "score": 82,
+      "trend": "stable"
+    },
+    {
+      "title": "Contact",
+      "views": 7650,
+      "score": 78,
+      "trend": "down"
+    }
+  ],
+  "queryTrends": {
+    "topQueries": [
+      {
+        "query": "AI visibility dashboard",
+        "volume": 1200,
+        "trend": "up",
+        "position": 3
+      },
+      {
+        "query": "SEO optimization tools",
+        "volume": 890,
+        "trend": "up",
+        "position": 5
+      },
+      {
+        "query": "Digital marketing analytics",
+        "volume": 650,
+        "trend": "stable",
+        "position": 8
+      }
+    ],
+    "trendingTopics": [
+      "Artificial Intelligence",
+      "Search Engine Optimization",
+      "Digital Marketing",
+      "Analytics",
+      "Performance Monitoring"
+    ]
+  },
+  "quickWins": [
+    {
+      "title": "Fix Broken Links",
+      "description": "Identify and fix 15 broken internal links",
+      "priority": "high",
+      "impact": "Immediate improvement in user experience"
+    },
+    {
+      "title": "Optimize Images",
+      "description": "Compress 50 images to improve page load speed",
+      "priority": "medium",
+      "impact": "15% faster page loading"
+    },
+    {
+      "title": "Update Content",
+      "description": "Refresh outdated content on 10 key pages",
+      "priority": "low",
+      "impact": "Better search rankings"
+    }
+  ]
+} 

@@ -1,0 +1,19 @@
+<template>
+    <div class="page-list">
+        <template for:each={pages} for:item="page" for:index="index">
+            <div key={page.path} class="slds-grid slds-grid_align-spread slds-m-bottom_small">
+                <div class="slds-col slds-size_10-of-12">
+                    <div class="slds-text-body_small slds-text-color_default slds-truncate">
+                        {page.path}
+                    </div>
+                    <div class="slds-text-body_small slds-text-color_weak">
+                        {page.mentions} AI mentions
+                    </div>
+                </div>
+                <div class="slds-col slds-size_2-of-12">
+                    <lightning-badge label={page.mentions} class="slds-theme_default"></lightning-badge>
+                </div>
+            </div>
+        </template>
+    </div>
+</template> 

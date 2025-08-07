@@ -1,0 +1,75 @@
+<template>
+    <lightning-card title="AI Visibility Insights" icon-name="utility:lightbulb">
+        <div class="insights-content">
+            <template if:true={insights}>
+                <template for:each={insights} for:item="insight">
+                    <div key={insight.title} class="insight-item">
+                        <div class="insight-header">
+                            <lightning-icon 
+                                icon-name={insight.icon} 
+                                size="small"
+                                class={insight.iconClass}>
+                            </lightning-icon>
+                            <h4 class="insight-title">{insight.title}</h4>
+                        </div>
+                        <p class="insight-description">{insight.description}</p>
+                    </div>
+                </template>
+            </template>
+            
+            <template if:false={insights}>
+                <div class="insight-item">
+                    <div class="insight-header">
+                        <lightning-icon 
+                            icon-name="utility:check" 
+                            size="small"
+                            class="insight-icon positive">
+                        </lightning-icon>
+                        <h4 class="insight-title">Strong Content Performance</h4>
+                    </div>
+                    <p class="insight-description">Your content is ranking well for target keywords with 85% visibility score</p>
+                </div>
+                
+                <div class="insight-item">
+                    <div class="insight-header">
+                        <lightning-icon 
+                            icon-name="utility:warning" 
+                            size="small"
+                            class="insight-icon warning">
+                        </lightning-icon>
+                        <h4 class="insight-title">Mobile Optimization Needed</h4>
+                    </div>
+                    <p class="insight-description">Mobile page speed is 15% below optimal, affecting mobile search rankings</p>
+                </div>
+                
+                <div class="insight-item">
+                    <div class="insight-header">
+                        <lightning-icon 
+                            icon-name="utility:up" 
+                            size="small"
+                            class="insight-icon positive">
+                        </lightning-icon>
+                        <h4 class="insight-title">Backlink Quality Improving</h4>
+                    </div>
+                    <p class="insight-description">Domain authority increased by 8 points this month</p>
+                </div>
+            </template>
+            
+            <!-- Action Buttons -->
+            <div class="insights-actions">
+                <lightning-button 
+                    label="View All Insights" 
+                    icon-name="utility:right"
+                    variant="neutral"
+                    onclick={handleViewAllInsights}>
+                </lightning-button>
+                <lightning-button 
+                    label="Generate Report" 
+                    icon-name="utility:download"
+                    variant="brand"
+                    onclick={handleGenerateReport}>
+                </lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template> 

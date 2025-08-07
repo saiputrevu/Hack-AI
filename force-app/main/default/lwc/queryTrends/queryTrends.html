@@ -1,0 +1,124 @@
+<template>
+    <div class="metric-card">
+        <div class="metric-header">
+            <div class="metric-title-section">
+                <h3 class="metric-title">AI Query Trends</h3>
+                <p class="metric-subtitle">Track user queries mentioning your brand over time</p>
+            </div>
+            <div class="header-controls">
+                <div class="input-container">
+                    <lightning-input 
+                        type="text" 
+                        value="6 months" 
+                        size="small"
+                        class="time-input">
+                    </lightning-input>
+                    <lightning-button-icon 
+                        icon-name="utility:down" 
+                        variant="border-filled" 
+                        size="small"
+                        class="metric-dropdown">
+                    </lightning-button-icon>
+                </div>
+            </div>
+        </div>
+        
+        <div class="chart-container">
+            <div class="chart-legend">
+                <div class="legend-item">
+                    <div class="legend-indicator total-indicator"></div>
+                    <span class="legend-label">Total Mentions</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-indicator positive-indicator"></div>
+                    <span class="legend-label">Positive Mentions</span>
+                </div>
+            </div>
+            
+            <div class="chart-area">
+                <svg class="chart-svg" width="600" height="270" viewBox="0 0 600 270">
+                    <!-- Y-axis grid lines -->
+                    <template for:each={yAxisLabels} for:item="label">
+                        <line 
+                            key={label.value}
+                            x1="40" 
+                            y1={label.y} 
+                            x2="560" 
+                            y2={label.y} 
+                            stroke="#c9c9c9" 
+                            stroke-width="1" 
+                            opacity="0.3"/>
+                    </template>
+                    
+                    <!-- Y-axis labels -->
+                    <template for:each={yAxisLabels} for:item="label">
+                        <text 
+                            key={label.value}
+                            x="35" 
+                            y={label.y} 
+                            text-anchor="end" 
+                            class="axis-label">
+                            {label.value}
+                        </text>
+                    </template>
+                    
+                    <!-- Chart lines -->
+                    <path 
+                        d={totalMentionsPath} 
+                        stroke="#4992fe" 
+                        stroke-width="2" 
+                        fill="none" 
+                        class="chart-line"/>
+                    
+                    <path 
+                        d={positiveMentionsPath} 
+                        stroke="#4992fe" 
+                        stroke-width="2" 
+                        fill="none" 
+                        opacity="0.7" 
+                        class="chart-line"/>
+                    
+                    <!-- Data points -->
+                    <template for:each={chartPoints} for:item="point">
+                        <circle 
+                            key={point.month}
+                            cx={point.x} 
+                            cy={point.totalY} 
+                            r="4" 
+                            fill="#4992fe" 
+                            class="data-point"/>
+                        
+                        <circle 
+                            key={point.month}
+                            cx={point.x} 
+                            cy={point.positiveY} 
+                            r="4" 
+                            fill="#4992fe" 
+                            opacity="0.7" 
+                            class="data-point"/>
+                    </template>
+                    
+                    <!-- X-axis labels -->
+                    <template for:each={chartPoints} for:item="point">
+                        <text 
+                            key={point.month}
+                            x={point.x} 
+                            y="260" 
+                            text-anchor="middle" 
+                            class="month-label">
+                            {point.month}
+                        </text>
+                    </template>
+                </svg>
+            </div>
+        </div>
+        
+        <div class="metric-actions">
+            <lightning-button 
+                label="View Data Table" 
+                variant="neutral" 
+                size="small">
+            </lightning-button>
+        </div>
+    </div>
+</template> 

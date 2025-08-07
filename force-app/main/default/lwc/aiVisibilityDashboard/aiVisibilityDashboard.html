@@ -1,0 +1,154 @@
+<template>
+    <lightning-card>
+        <!-- Dashboard Header -->
+        <div slot="header" class="dashboard-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <h1 class="dashboard-title">AI Visibility Dashboard</h1>
+                    <p class="dashboard-subtitle">Comprehensive visibility and performance insights</p>
+                </div>
+                <div class="header-right">
+                    <lightning-button-group>
+                        <lightning-button 
+                            label="Export Report" 
+                            icon-name="utility:download" 
+                            variant="neutral">
+                        </lightning-button>
+                        <lightning-button 
+                            label="Refresh Data" 
+                            icon-name="utility:refresh" 
+                            variant="brand"
+                            onclick={handleRefresh}>
+                        </lightning-button>
+                    </lightning-button-group>
+                </div>
+            </div>
+            <div class="last-updated">
+                <lightning-icon icon-name="utility:clock" size="x-small"></lightning-icon>
+                <span>Last updated: {lastUpdated}</span>
+            </div>
+        </div>
+
+        <!-- Main Dashboard Content -->
+        <div class="dashboard-content">
+            <!-- AI Visibility Score Card -->
+            <div class="score-section">
+                <c-ai-visibility-score-card 
+                    score={aiVisibilityScore.mainScore}
+                    content-quality={aiVisibilityScore.contentQuality}
+                    technical-seo={aiVisibilityScore.technicalSeo}
+                    user-experience={aiVisibilityScore.userExperience}
+                    brand-authority={aiVisibilityScore.brandAuthority}
+                    trend-value={aiVisibilityScore.trendValue}
+                    trend-type={aiVisibilityScore.trendType}>
+                </c-ai-visibility-score-card>
+            </div>
+
+            <!-- Key Metrics Row -->
+            <div class="metrics-row">
+                <c-metric-card 
+                    title="Total Mentions" 
+                    value={metrics.totalMentions.value}
+                    change={metrics.totalMentions.change}
+                    change-label="Month over Month"
+                    change-type={metrics.totalMentions.changeType}
+                    period={metrics.totalMentions.period}>
+                </c-metric-card>
+                
+                <c-metric-card 
+                    title="Response Rate" 
+                    value={metrics.responseRate.value}
+                    change={metrics.responseRate.change}
+                    change-label="Month over Month"
+                    change-type={metrics.responseRate.changeType}
+                    period={metrics.responseRate.period}>
+                </c-metric-card>
+                
+                <c-metric-card 
+                    title="Sentiment Score" 
+                    value={metrics.sentimentScore.value}
+                    badge-text={metrics.sentimentScore.badgeText}
+                    badge-type={metrics.sentimentScore.badgeType}
+                    period={metrics.sentimentScore.period}>
+                </c-metric-card>
+                
+                <c-metric-card 
+                    title="Page Performance" 
+                    value={metrics.pagePerformance.value}
+                    change={metrics.pagePerformance.change}
+                    change-label="Month over Month"
+                    change-type={metrics.pagePerformance.changeType}
+                    period={metrics.pagePerformance.period}>
+                </c-metric-card>
+            </div>
+
+            <!-- Performance Metrics -->
+            <div class="performance-section">
+                <lightning-card title="Performance Metrics" icon-name="utility:chart">
+                    <div class="performance-grid">
+                        <div class="performance-item">
+                            <div class="performance-label">Search Impressions</div>
+                            <div class="performance-value">{performanceMetrics.searchImpressions}</div>
+                        </div>
+                        <div class="performance-item">
+                            <div class="performance-label">Click Through Rate</div>
+                            <div class="performance-value">{performanceMetrics.clickThroughRate}</div>
+                        </div>
+                        <div class="performance-item">
+                            <div class="performance-label">Average Load Time</div>
+                            <div class="performance-value">{performanceMetrics.averageLoadTime}</div>
+                        </div>
+                        <div class="performance-item">
+                            <div class="performance-label">Bounce Rate</div>
+                            <div class="performance-value">{performanceMetrics.bounceRate}</div>
+                        </div>
+                    </div>
+                </lightning-card>
+            </div>
+
+            <!-- Analysis Cards Row -->
+            <div class="cards-row">
+                <c-competitors-card></c-competitors-card>
+                <c-sources-card></c-sources-card>
+                <c-pages-card></c-pages-card>
+            </div>
+
+            <!-- Analysis Row -->
+            <div class="analysis-row">
+                <c-mentions-analysis></c-mentions-analysis>
+                <c-sentiment-analysis></c-sentiment-analysis>
+            </div>
+
+            <!-- Trends and Insights Row -->
+            <div class="trends-row">
+                <c-query-trends></c-query-trends>
+                <c-ai-visibility-insights insights={insights}></c-ai-visibility-insights>
+            </div>
+
+            <!-- Quick Wins and Recommendations -->
+            <div class="recommendations-row">
+                <c-quick-win-card></c-quick-win-card>
+                <div class="recommendations-section">
+                    <lightning-card title="Recommendations" icon-name="utility:lightbulb">
+                        <template for:each={recommendations} for:item="recommendation">
+                            <div key={recommendation.title} class="recommendation-item">
+                                <div class="recommendation-header">
+                                    <lightning-badge 
+                                        label={recommendation.priority} 
+                                        class={recommendation.priorityClass}>
+                                    </lightning-badge>
+                                    <h4 class="recommendation-title">{recommendation.title}</h4>
+                                </div>
+                                <p class="recommendation-description">{recommendation.description}</p>
+                                <div class="recommendation-meta">
+                                    <span class="impact">{recommendation.impact}</span>
+                                    <span class="estimated-time">{recommendation.estimatedTime}</span>
+                                </div>
+                            </div>
+                        </template>
+                    </lightning-card>
+                </div>
+            </div>
+        </div>
+    </lightning-card>
+</template> 

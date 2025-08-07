@@ -1,0 +1,125 @@
+.metric-card {
+    background: #ffffff;
+    border: 1px solid #c9c9c9;
+    border-radius: 20px;
+    padding: 16px;
+    box-shadow: 0px 2px 2px 0px rgba(0,0,0,0.1);
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.metric-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.metric-title-section {
+    flex: 1;
+}
+
+.metric-title {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 22px;
+    color: #2e2e2e;
+    margin: 0 0 4px 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.metric-period {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+    color: #5c5c5c;
+    margin: 0;
+}
+
+.metric-dropdown {
+    flex-shrink: 0;
+}
+
+.metric-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.metric-value {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 40px;
+    color: #2e2e2e;
+    margin-bottom: 8px;
+}
+
+.metric-change {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.change-value {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+}
+
+.change-value.positive {
+    color: #056764;
+}
+
+.change-value.negative {
+    color: #b60554;
+}
+
+.change-label {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+    color: #5c5c5c;
+}
+
+/* Badge styling */
+.badge-success {
+    background-color: #cdefc4;
+    color: #22683e;
+}
+
+.badge-warning {
+    background-color: #f9e3b6;
+    color: #8c4b02;
+}
+
+.badge-error {
+    background-color: #fddde3;
+    color: #b60554;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .metric-card {
+        padding: 12px;
+        min-height: 120px;
+    }
+    
+    .metric-value {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    
+    .metric-title {
+        font-size: 14px;
+        line-height: 20px;
+    }
+} 

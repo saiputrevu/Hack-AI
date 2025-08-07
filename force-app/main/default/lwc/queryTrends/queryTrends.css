@@ -1,0 +1,184 @@
+.metric-card {
+    background: #ffffff;
+    border: 1px solid #c9c9c9;
+    border-radius: 20px;
+    padding: 16px;
+    box-shadow: 0px 2px 2px 0px rgba(0,0,0,0.1);
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.metric-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.metric-title-section {
+    flex: 1;
+}
+
+.metric-title {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 22px;
+    color: #2e2e2e;
+    margin: 0 0 4px 0;
+}
+
+.metric-subtitle {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+    color: #5c5c5c;
+    margin: 0;
+}
+
+.header-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.time-input {
+    width: 116px;
+}
+
+.metric-dropdown {
+    flex-shrink: 0;
+}
+
+.chart-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+    min-height: 304px;
+}
+
+.chart-legend {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.total-indicator {
+    background-color: #4992fe;
+}
+
+.positive-indicator {
+    background-color: #4992fe;
+    opacity: 0.7;
+}
+
+.legend-label {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: #444444;
+}
+
+.chart-area {
+    flex: 1;
+    position: relative;
+    min-height: 270px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chart-svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.chart-line {
+    transition: stroke-width 0.2s ease;
+}
+
+.chart-line:hover {
+    stroke-width: 3;
+}
+
+.data-point {
+    transition: r 0.2s ease;
+    cursor: pointer;
+}
+
+.data-point:hover {
+    r: 6;
+}
+
+.axis-label {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 18px;
+    color: #2e2e2e;
+    fill: #2e2e2e;
+}
+
+.month-label {
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 18px;
+    color: #2e2e2e;
+    fill: #2e2e2e;
+}
+
+.metric-actions {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 16px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .metric-card {
+        padding: 12px;
+        min-height: 350px;
+    }
+    
+    .metric-title {
+        font-size: 14px;
+        line-height: 20px;
+    }
+    
+    .chart-container {
+        min-height: 250px;
+    }
+    
+    .chart-svg {
+        width: 100%;
+        height: auto;
+    }
+    
+    .legend-label {
+        font-size: 11px;
+        line-height: 16px;
+    }
+} 

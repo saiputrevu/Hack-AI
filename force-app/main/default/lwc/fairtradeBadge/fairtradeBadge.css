@@ -1,0 +1,50 @@
+.fairtrade-badge {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.fairtrade-badge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.badge-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fairtrade-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .fairtrade-badge {
+        padding: 6px 10px;
+    }
+    
+    .fairtrade-logo {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .fairtrade-badge {
+        box-shadow: none !important;
+    }
+} 

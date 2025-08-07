@@ -1,0 +1,12 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "name": "AI Visibility Dashboard Project",
+  "namespace": "",
+  "sfdcLoginUrl": "https://alpinecommerce-6c.my.salesforce.com/",
+  "sourceApiVersion": "64.0"
+}

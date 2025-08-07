@@ -1,0 +1,217 @@
+{
+  "timeRange": "6-months",
+  "chartData": {
+    "labels": ["January", "February", "March", "April", "May", "June"],
+    "datasets": [
+      {
+        "label": "Total Mentions",
+        "data": [450, 520, 480, 600, 580, 650],
+        "borderColor": "#4992fe",
+        "backgroundColor": "rgba(73, 146, 254, 0.1)",
+        "borderWidth": 2,
+        "fill": true,
+        "tension": 0.4
+      },
+      {
+        "label": "Positive Mentions",
+        "data": [380, 440, 400, 520, 500, 580],
+        "borderColor": "#06a59a",
+        "backgroundColor": "rgba(6, 165, 154, 0.1)",
+        "borderWidth": 2,
+        "fill": true,
+        "tension": 0.4
+      }
+    ]
+  },
+  "chartOptions": {
+    "responsive": true,
+    "maintainAspectRatio": false,
+    "plugins": {
+      "legend": {
+        "display": false
+      },
+      "tooltip": {
+        "mode": "index",
+        "intersect": false,
+        "backgroundColor": "rgba(0, 0, 0, 0.8)",
+        "titleColor": "#ffffff",
+        "bodyColor": "#ffffff",
+        "borderColor": "#4992fe",
+        "borderWidth": 1
+      }
+    },
+    "scales": {
+      "x": {
+        "display": true,
+        "grid": {
+          "display": false
+        },
+        "ticks": {
+          "color": "#2e2e2e",
+          "font": {
+            "size": 13,
+            "family": "SF Pro"
+          }
+        }
+      },
+      "y": {
+        "display": true,
+        "position": "left",
+        "grid": {
+          "color": "#c9c9c9",
+          "drawBorder": false
+        },
+        "ticks": {
+          "color": "#2e2e2e",
+          "font": {
+            "size": 13,
+            "family": "SF Pro"
+          },
+          "callback": "function(value) { return value; }"
+        },
+        "title": {
+          "display": true,
+          "text": "# of mentions",
+          "color": "#2e2e2e",
+          "font": {
+            "size": 12,
+            "family": "SF Pro",
+            "weight": "600"
+          }
+        }
+      }
+    },
+    "interaction": {
+      "mode": "nearest",
+      "axis": "x",
+      "intersect": false
+    },
+    "elements": {
+      "point": {
+        "radius": 4,
+        "hoverRadius": 6,
+        "backgroundColor": "#4992fe",
+        "borderColor": "#ffffff",
+        "borderWidth": 2
+      }
+    }
+  },
+  "chartDataByRange": {
+    "3-months": {
+      "labels": ["April", "May", "June"],
+      "datasets": [
+        {
+          "label": "Total Mentions",
+          "data": [600, 580, 650],
+          "borderColor": "#4992fe",
+          "backgroundColor": "rgba(73, 146, 254, 0.1)",
+          "borderWidth": 2,
+          "fill": true,
+          "tension": 0.4
+        },
+        {
+          "label": "Positive Mentions",
+          "data": [520, 500, 580],
+          "borderColor": "#06a59a",
+          "backgroundColor": "rgba(6, 165, 154, 0.1)",
+          "borderWidth": 2,
+          "fill": true,
+          "tension": 0.4
+        }
+      ]
+    },
+    "6-months": {
+      "labels": ["January", "February", "March", "April", "May", "June"],
+      "datasets": [
+        {
+          "label": "Total Mentions",
+          "data": [450, 520, 480, 600, 580, 650],
+          "borderColor": "#4992fe",
+          "backgroundColor": "rgba(73, 146, 254, 0.1)",
+          "borderWidth": 2,
+          "fill": true,
+          "tension": 0.4
+        },
+        {
+          "label": "Positive Mentions",
+          "data": [380, 440, 400, 520, 500, 580],
+          "borderColor": "#06a59a",
+          "backgroundColor": "rgba(6, 165, 154, 0.1)",
+          "borderWidth": 2,
+          "fill": true,
+          "tension": 0.4
+        }
+      ]
+    },
+    "1-year": {
+      "labels": ["July", "August", "September", "October", "November", "December", "January", "February", "March", "April", "May", "June"],
+      "datasets": [
+        {
+          "label": "Total Mentions",
+          "data": [320, 380, 420, 450, 520, 480, 450, 520, 480, 600, 580, 650],
+          "borderColor": "#4992fe",
+          "backgroundColor": "rgba(73, 146, 254, 0.1)",
+          "borderWidth": 2,
+          "fill": true,
+          "tension": 0.4
+        },
+        {
+          "label": "Positive Mentions",
+          "data": [280, 340, 380, 400, 440, 400, 380, 440, 400, 520, 500, 580],
+          "borderColor": "#06a59a",
+          "backgroundColor": "rgba(6, 165, 154, 0.1)",
+          "borderWidth": 2,
+          "fill": true,
+          "tension": 0.4
+        }
+      ]
+    }
+  },
+  "chartStats": {
+    "3-months": {
+      "totalMentions": 1830,
+      "positiveMentions": 1600,
+      "growthRate": "+8.3%",
+      "avgMentions": 610
+    },
+    "6-months": {
+      "totalMentions": 3280,
+      "positiveMentions": 2820,
+      "growthRate": "+12.5%",
+      "avgMentions": 547
+    },
+    "1-year": {
+      "totalMentions": 5680,
+      "positiveMentions": 4820,
+      "growthRate": "+15.2%",
+      "avgMentions": 473
+    }
+  },
+  "timeRangeOptions": [
+    {
+      "label": "3 months",
+      "value": "3-months"
+    },
+    {
+      "label": "6 months",
+      "value": "6-months"
+    },
+    {
+      "label": "1 year",
+      "value": "1-year"
+    }
+  ],
+  "metadata": {
+    "description": "AI Query Trends Chart Data",
+    "version": "1.0",
+    "created": "2024-01-15",
+    "dataSource": "Mock Data for Figma Design",
+    "chartType": "Line Chart",
+    "colors": {
+      "primary": "#4992fe",
+      "secondary": "#06a59a",
+      "background": "rgba(73, 146, 254, 0.1)",
+      "backgroundSecondary": "rgba(6, 165, 154, 0.1)"
+    }
+  }
+} 

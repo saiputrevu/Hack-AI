@@ -1,0 +1,67 @@
+<template>
+    <div class="dashboard-container">
+        <!-- AI Visibility Score Banner -->
+        <c-ai-visibility-score-card></c-ai-visibility-score-card>
+
+        <!-- Additional Dashboard Sections -->
+        <div class="additional-sections">
+            <!-- AI Visibility Insights Section -->
+
+            <!-- Metrics Row -->
+            <div class="metrics-row">
+                <c-metric-card 
+                    title="AI Visibility Score" 
+                    value="85%" 
+                    change="-5%" 
+                    change-label="Month over Month"
+                    change-type="negative"
+                    period="In January">
+                </c-metric-card>
+                
+                <c-metric-card 
+                    title="Total Mentions" 
+                    value="2,847" 
+                    change="+12%" 
+                    change-label="Month over Month"
+                    change-type="positive"
+                    period="In January">
+                </c-metric-card>
+                
+                <c-metric-card 
+                    title="Response Rate" 
+                    value="67%" 
+                    change="-3%" 
+                    change-label="Month over Month"
+                    change-type="negative"
+                    period="In January">
+                </c-metric-card>
+                
+                <c-metric-card 
+                    title="Sentiment Score" 
+                    value="4.2/5" 
+                    badge-text="Positive trend"
+                    badge-type="success"
+                    period="In January">
+                </c-metric-card>
+            </div>
+
+            <!-- Cards Row -->
+            <div class="cards-row">
+                <c-competitors-card></c-competitors-card>
+                <c-sources-card></c-sources-card>
+                <c-pages-card></c-pages-card>
+            </div>
+
+            <!-- Analysis Row -->
+            <div class="analysis-row">
+                <c-mentions-analysis></c-mentions-analysis>
+                <c-sentiment-analysis></c-sentiment-analysis>
+            </div>
+
+            <!-- Trends Row -->
+            <div class="trends-row">
+                <c-query-trends></c-query-trends>
+            </div>
+        </div>
+    </div>
+</template> 

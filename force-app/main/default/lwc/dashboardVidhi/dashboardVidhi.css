@@ -1,0 +1,96 @@
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.metrics-row {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.metrics-row > * {
+    flex: 1;
+    min-width: 280px;
+    max-width: 320px;
+}
+
+.cards-row {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.cards-row > * {
+    flex: 1;
+    min-width: 400px;
+    max-width: 450px;
+}
+
+.analysis-row {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.analysis-row > * {
+    flex: 1;
+    min-width: 600px;
+}
+
+.trends-row {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.trends-row > * {
+    flex: 1;
+    min-width: 600px;
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+    .metrics-row > * {
+        min-width: 250px;
+    }
+    
+    .cards-row > * {
+        min-width: 350px;
+    }
+    
+    .analysis-row > *,
+    .trends-row > * {
+        min-width: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding: 0.5rem;
+    }
+    
+    .metrics-row,
+    .cards-row,
+    .analysis-row,
+    .trends-row {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .metrics-row > *,
+    .cards-row > *,
+    .analysis-row > *,
+    .trends-row > * {
+        min-width: 100%;
+        max-width: 100%;
+    }
+} 
